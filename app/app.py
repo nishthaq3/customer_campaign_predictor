@@ -103,13 +103,19 @@ st.markdown(
         color: white !important; 
         font-weight: 900 !important;
     }
+    /* Sidebar selectbox label */
+    [data-testid="stSidebar"] .stSelectbox label,
+    [data-testid="stSidebar"] .stSelectbox label p {
+    color: white !important;
+    font-weight: 700 !important;
+    }
 
     </style>
     """,
     unsafe_allow_html=True
 )
 
-st.sidebar.markdown("##Navigation")  
+st.sidebar.markdown("## Navigation")  
 
 menu = st.sidebar.selectbox(
     "Choose a section:",
@@ -129,7 +135,7 @@ elif menu == "Know the Model":
 elif menu == "Contact Me":
     st.sidebar.write("**Email:** nishthatripathi05@gmail.com\n\n**GitHub:** github.com/nishthaq3")
 
-st.markdown("<h1>Customer Campaign Response Predictor🛍️</h1>", unsafe_allow_html=True)
+st.markdown("<h1>Customer Campaign Response Predictor</h1>", unsafe_allow_html=True)
 
 st.markdown(
     """
