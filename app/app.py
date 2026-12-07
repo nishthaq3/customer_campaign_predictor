@@ -129,7 +129,7 @@ if menu == "Overview":
 
 elif menu == "Know the Model":
     st.sidebar.write(
-        "**This app uses a Support Vector Machine (SVM) classifier trained on customer behavior and demographics.**"
+        "**This app uses a Random forest classifier trained on customer behavior and demographics.**"
     )
 
 elif menu == "Contact Me":
