@@ -3,14 +3,14 @@ import pandas as pd
 import os
 import joblib
 
-#Load model (robust path)
+#Load model 
 current_dir = os.path.dirname(os.path.abspath(__file__))
 model_path = os.path.join(current_dir, "..", "model", "campaign_response_model.pkl")
 model = joblib.load(model_path)
 
 
 st.set_page_config(
-    page_title="🛍️ Customer Campaign Response Predictor",
+    page_title="Customer Campaign Response Predictor",
     page_icon="",
     layout="centered",
     initial_sidebar_state="expanded"
@@ -109,7 +109,7 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-st.sidebar.markdown("## 📌 Navigation")  
+st.sidebar.markdown("##Navigation")  
 
 menu = st.sidebar.selectbox(
     "Choose a section:",
